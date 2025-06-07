@@ -1,0 +1,6 @@
+git clone https://github.com/usxvarshosazm/UAVPhoto.git
+cd UAVPhoto
+cp /path/to/yourfile.pdf .
+git add yourfile.pdf
+git commit -m "add my pdf file"
+git push
